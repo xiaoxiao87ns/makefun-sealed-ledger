@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEALED LEDGER — two bots bid blind for 30 delivery orders</title>
+<meta name="description" content="A replayable duel arena for autonomous bots: 8 bots, 30 orders, 56 league duels, 2 seat-swapped legs. Same seed, same duel, same hash.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true"><span class="bm-flap"></span><span class="bm-seal">SL</span></div>
+    <div>
+      <h1>SEALED LEDGER</h1>
+      <p>Two bots bid blind for 30 orders: win cheap and starve, or pass and watch your rival eat.</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Screens">
+    <button type="button" data-nav="arena">1 ARENA</button>
+    <button type="button" data-nav="replay">2 REPLAY</button>
+    <button type="button" data-nav="leaderboard">3 LEADERBOARD</button>
+    <button type="button" data-nav="compare">4 COMPARE</button>
+    <button type="button" data-nav="developer">5 DEVELOPER</button>
+  </nav>
+</header>
+
+<main>
+  <section id="screen-arena" class="screen" aria-label="Live duel arena"></section>
+  <section id="screen-replay" class="screen" aria-label="Duel replay"></section>
+  <section id="screen-leaderboard" class="screen" aria-label="League leaderboard"></section>
+  <section id="screen-compare" class="screen" aria-label="Version comparison"></section>
+  <section id="screen-developer" class="screen" aria-label="Developer sandbox"></section>
+</main>
+
+<footer class="footer">
+  <div id="counts-strip"></div>
+  <p class="footer-rules">Rules: 30 seeded orders (size 1–5, ceiling 8–28) · 24 capacity per leg · bid must beat cost 3/unit and stay under the ceiling ·
+  lowest valid bid wins · ties to seat A in leg 1, seat B in leg 2 · same orders twice, seats swapped · higher total wins.
+  Space = play/pause, arrows = step, 1–5 = screens.</p>
+</footer>
+
+<script src="./src/rng.js"></script>
+<script src="./src/hash.js"></script>
+<script src="./src/orders.js"></script>
+<script src="./src/rules.js"></script>
+<script src="./src/format.js"></script>
+<script src="./src/bots-core.js"></script>
+<script src="./src/bots-data.js"></script>
+<script src="./src/bots-aggressive.js"></script>
+<script src="./src/bots-patient.js"></script>
+<script src="./src/bots-adaptive.js"></script>
+<script src="./src/bots-clever.js"></script>
+<script src="./src/duel.js"></script>
+<script src="./src/league.js"></script>
+<script src="./src/compare.js"></script>
+<script src="./src/export.js"></script>
+<script src="./src/intent.js"></script>
+<script src="./src/portraits.js"></script>
+<script src="./src/envelopes.js"></script>
+<script src="./src/timeline.js"></script>
+<script src="./src/choice-card.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/state.js"></script>
+<script src="./src/sandbox.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/arena.js"></script>
+<script src="./src/replay.js"></script>
+<script src="./src/leaderboard.js"></script>
+<script src="./src/compare-screen.js"></script>
+<script src="./src/developer.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
